@@ -1,0 +1,57 @@
+Scripts {
+    layout: vertical;
+}
+
+#scriptscontainer {
+    height: 95%;
+}
+
+#sidebar {
+    width: 1fr;
+    border: solid gray;
+}
+
+#search {
+    margin: 0 0 1 0;
+}
+
+#delete {
+    width: 1fr;
+    margin: 0 1;
+}
+
+#new {
+    margin: 0 1;
+    width: 1fr;
+}
+
+#copy {
+    margin: 0 1 0 1;
+    width: 1fr;
+}
+
+#list-container {
+    width: 1fr;
+    margin: 0 1 1 1;
+    height: 1fr;
+}
+
+#list {
+}
+
+#editor {
+    width: 3fr;
+    border: solid gray;
+}
+
+#title {
+    margin: 0 1 1 0 ;
+}
+
+TextArea {
+    height: 4fr;
+}
+
+#save {
+    margin: 1 0 0 1;
+}

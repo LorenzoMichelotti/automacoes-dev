@@ -1,0 +1,17 @@
+#confirm-modal {
+    width: 60%;
+    height: 30%;
+    align: center middle;
+}
+
+#confirm-label {
+    width: 100%;
+    align: center middle;
+    text-align: center
+}
+
+#confirm-button-container {
+    align: center middle;
+    height: auto;
+    margin: 1 0 0 0;   
+}
